@@ -4,7 +4,7 @@ public:
         int n = nums.size();
         vector<int> ans(n);
 
-        int left = 0, right = n - 1;
+        int left = 0, right = n - 1; //initializing pointers
         int pos = n - 1;
 
         while (left <= right) {
